@@ -1,0 +1,19 @@
+{
+  "frames": 44,
+  "frameWidth": 480,
+  "frameHeight": 640,
+  "idle": 23,
+  "sprite": "sprite.jpg",
+  "background": "#f9f2f0",
+  "source": {
+    "frames": 192,
+    "left": [
+      32,
+      55
+    ],
+    "right": [
+      124,
+      144
+    ]
+  }
+}
