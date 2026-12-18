@@ -1,39 +1,110 @@
-# Pratiksha Bhagat — Portfolio
+# Pratiksha Bhagat — Personal Portfolio
 
-Plain HTML + CSS + vanilla JS. No build step.
+> Building thoughtful digital experiences at the intersection of technology, AI, and product thinking.
 
-## Run locally
-    cd pratiksha-portfolio
-    python3 -m http.server 8000      # then open http://localhost:8000
-(Opening index.html directly also works; a local server is just more reliable.)
+🌐 **Live Portfolio:** [pratikshabhagat.vercel.app](https://pratikshabhagat.vercel.app/)  
+💼 **GitHub:** [github.com/pratiksha254](https://github.com/pratiksha254)  
+📍 Pune, Maharashtra, India
 
-## Structure
-    index.html            all sections (semantic HTML)
-    css/styles.css        themes (CSS custom properties), layout, components
-    js/config.js          EDIT ME: resume path, project screenshots, tech stack list
-    js/theme.js           cinematic day/night transition
-    js/hero.js            interactive character (canvas sprite engine from interactive-hero.zip)
-    js/main.js            menu, scroll reveal/spy, tech stack render, mailto form
-    assets/hero/          sprite.jpg + sprite.json (44 frames, idle = 23)
-    assets/img/           About portrait
-    assets/projects/      put project screenshots here
-    assets/resume/        put your resume PDF here
+---
 
-## Resume
-Save your PDF as `assets/resume/Pratiksha_Bhagat_Resume.pdf`, or change `RESUME_URL` in `js/config.js`.
+## About
 
-## Project screenshots
-Add an image to `assets/projects/` and set its file name in `SHOTS` in `js/config.js`.
+Hi, I'm **Pratiksha**, an Electronics and Telecommunication Engineering student at VIIT Pune, graduating in 2027.
 
-## Update content
-Projects, experience, clubs, About text and links are plain HTML in `index.html`; search for the name and edit.
+I'm a product-minded builder interested in understanding real-world problems, exploring emerging technologies, and turning ideas into useful digital products.
 
-## Hero character
-`hero.js` maps the cursor's horizontal position (-1…1) to a frame between 0 and 43 of the sprite (23 = idle), blends adjacent frames
-on the canvas and eases with a critically-damped spring. It returns to idle when the cursor leaves. Tracking is disabled on touch
-devices and with prefers-reduced-motion (static idle pose). Feel is tuned in `CFG` at the top of the file.
+My interests lie in:
 
-## Day/night transition
-`theme.js` uses the View Transitions API: the new theme is revealed through a feathered radial mask (`--r`, animated with WAAPI)
-centred on the toggle's exact position, so night (or the pink-lavender day) spreads across the page. Browsers without View
-Transitions get a glowing expanding circle instead; reduced-motion users get an instant swap. The choice is saved in localStorage.
+- AI-powered products and LLM applications
+- Product discovery, strategy, and user experience
+- Full-stack development and software engineering
+- RAG systems and knowledge graphs
+
+## Featured Work
+
+### Intellify — AI Product Review Intelligence
+An AI-powered platform designed to transform scattered customer reviews into structured, evidence-grounded product insights.
+
+**Technologies:** Python, FastAPI, NLP, VADER, Ollama, PostgreSQL
+
+### AgriPredict — Agricultural Decision Support
+A web platform designed to provide agricultural insights and support informed decisions for farmers.
+
+**Technologies:** Python, AI/ML, Multi-agent Systems, Web Technologies
+
+### EatFit — Food & Nutrition Platform
+A consumer-focused web experience for exploring food, nutrition, and healthy living.
+
+**Technologies:** HTML, CSS, JavaScript, Python
+
+Explore more on the [live portfolio](https://pratikshabhagat.vercel.app/).
+
+## Experience
+
+**AtlasRAG — Project Intern**  
+*Paragon Technologies Inc. | July 2026 – November 2026*
+
+Worked on a knowledge-graph-powered RAG system involving approximately 6,500 pages of text, with a focus on semantic retrieval, Neo4j, metadata preservation, and retrieval accuracy.
+
+**AutoRFP — Product Intern**  
+*Paragon Technologies Inc. | 2025*
+
+Worked on product research, industry analysis, competitive research, and identifying product improvement opportunities.
+
+## Leadership & Communities
+
+- **CodeChef VIIT** — Publicity & Sponsorship Lead
+- **GDG on Campus VIIT** — Team Member
+- **Cisco Networking Academy VIIT** — Publicity Team Member
+- **SmartEd Innovations** — Campus Ambassador
+
+## Tech Stack
+
+**Languages:** Python, C++, JavaScript  
+**Frontend:** HTML, CSS, JavaScript  
+**Backend:** FastAPI, REST APIs  
+**Databases:** PostgreSQL, Neo4j  
+**AI & Data:** NLP, RAG, LLM Applications, Multi-agent Systems  
+**Tools:** Git, GitHub, Docker, Ollama
+
+## About This Portfolio
+
+This portfolio is built with:
+
+- Semantic HTML5
+- CSS3 and custom properties
+- Vanilla JavaScript
+- Canvas-based interactive hero character
+- CSS animations and View Transitions API
+
+No frontend framework or build step is required.
+
+## Run Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/pratiksha254/pratiksha-portfolio.git
+cd pratiksha-portfolio
+```
+
+Start a local development server:
+
+```bash
+python -m http.server 8000
+```
+
+Open `http://localhost:8000` in your browser.
+
+## Get in Touch
+
+Have an interesting idea, collaboration, or opportunity?
+
+📧 **[pratikshabhagat254@gmail.com](mailto:pratikshabhagat254@gmail.com)**
+
+🌐 **[Visit my portfolio](https://pratikshabhagat.vercel.app/)**
+
+---
+
+*Made with curiosity, code, and a little bit of pink. ♡*
