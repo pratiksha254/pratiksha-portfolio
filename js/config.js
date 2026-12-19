@@ -1,7 +1,7 @@
 /* ===== Edit me ===== */
 window.SITE = {
   // Put your resume PDF at this path (or change the path). The fixed RESUME tab opens it in a new tab.
-  RESUME_URL: "assets/resume/Pratiksha_Bhagat_Resume.pdf",
+  RESUME_URL: "assets/resume/Pratiksha_PM_Resume.pdf",
   EMAIL: "pratikshabhagat254@gmail.com",
   // Values from assets/hero/sprite.json (inlined so the site also works from file://)
   HERO: { sprite: "assets/hero/sprite.jpg", frames: 44, idle: 23, w: 480, h: 640 },
