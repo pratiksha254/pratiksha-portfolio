@@ -652,3 +652,190 @@ shadow:var(--sh);
   transform: translateY(-5px);
   box-shadow: 0 15px 35px rgba(180, 80, 140, .12);
 }
+
+/* =========================================
+   LEADERSHIP — RICH DARK GRADIENT FINISH
+========================================= */
+
+html[data-theme="dark"] #clubs .club:nth-child(1) {
+    background:
+        radial-gradient(
+            ellipse at 20% 0%,
+            rgba(220, 155, 207, 0.42),
+            transparent 65%
+        ),
+        linear-gradient(
+            145deg,
+            #493047 0%,
+            #302034 55%,
+            #21152A 100%
+        ) !important;
+}
+
+html[data-theme="dark"] #clubs .club:nth-child(2) {
+    background:
+        radial-gradient(
+            ellipse at 20% 0%,
+            rgba(166, 145, 222, 0.42),
+            transparent 65%
+        ),
+        linear-gradient(
+            145deg,
+            #40304F 0%,
+            #2D203B 55%,
+            #21152A 100%
+        ) !important;
+}
+
+html[data-theme="dark"] #clubs .club:nth-child(3) {
+    background:
+        radial-gradient(
+            ellipse at 20% 0%,
+            rgba(220, 150, 157, 0.38),
+            transparent 65%
+        ),
+        linear-gradient(
+            145deg,
+            #49303B 0%,
+            #30202F 55%,
+            #21152A 100%
+        ) !important;
+}
+
+html[data-theme="dark"] #clubs .club:nth-child(4) {
+    background:
+        radial-gradient(
+            ellipse at 20% 0%,
+            rgba(174, 153, 231, 0.42),
+            transparent 65%
+        ),
+        linear-gradient(
+            145deg,
+            #40334F 0%,
+            #2C203A 55%,
+            #21152A 100%
+        ) !important;
+}
+
+/* Preserve readability */
+html[data-theme="dark"] #clubs .club h3 {
+    color: #F9F3FC !important;
+}
+
+html[data-theme="dark"] #clubs .club p,
+html[data-theme="dark"] #clubs .club li {
+    color: #D6C6DF !important;
+}
+
+html[data-theme="dark"] #clubs .club {
+    border: 1px solid rgba(216, 183, 245, 0.2) !important;
+}
+
+
+/* =========================================
+   SELECTED PROJECTS — RESPONSIVE LAYOUT
+========================================= */
+
+/* Tablet */
+@media (max-width: 860px) {
+    .gp .proj,
+    .gp .proj.big {
+        grid-template-columns: 1fr !important;
+        grid-template-rows: auto 1fr;
+        min-height: auto;
+    }
+
+    .gp .proj .shot,
+    .gp .proj.big .shot {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        aspect-ratio: 16 / 9;
+    }
+
+    .gp .proj .pbody {
+        width: 100%;
+        padding: 1.5rem;
+    }
+
+    .gp .proj .feat {
+        columns: 1;
+    }
+}
+
+/* Mobile */
+@media (max-width: 560px) {
+    #projects {
+        padding-top: 3.5rem;
+    }
+
+    #projects h2 {
+        font-size: clamp(2.2rem, 10vw, 3rem);
+    }
+
+    .gp {
+        gap: 1.4rem;
+        margin-top: 1.5rem;
+    }
+
+    .gp .proj,
+    .gp .proj.big {
+        grid-template-columns: minmax(0, 1fr) !important;
+        border-radius: 22px;
+        min-height: 0;
+    }
+
+    .gp .proj .shot,
+    .gp .proj.big .shot {
+        min-height: 210px;
+        aspect-ratio: 16 / 10;
+    }
+
+    .gp .proj .pbody {
+        padding: 1.25rem;
+    }
+
+    .gp .proj .pbody h3 {
+        font-size: 1.8rem;
+    }
+
+    .gp .proj .pbody p {
+        font-size: .94rem;
+        line-height: 1.65;
+    }
+
+    .gp .proj .feat {
+        padding-left: 1.1rem;
+        margin-top: .7rem;
+    }
+
+    .gp .proj .tags {
+        gap: .4rem;
+    }
+
+    .gp .proj .tags span {
+        font-size: .73rem;
+    }
+
+    .gp .proj .pbody .row {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: .65rem;
+    }
+
+    .gp .proj .pbody .row .btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* Very small phones */
+@media (max-width: 380px) {
+    .gp .proj .pbody {
+        padding: 1rem;
+    }
+
+    .gp .proj .pbody h3 {
+        font-size: 1.6rem;
+    }
+}
