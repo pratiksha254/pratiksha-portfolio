@@ -364,7 +364,9 @@ shadow:var(--sh);
    RESPONSIVE NAVBAR
 ================================= */
 
+
 @media (max-width: 1100px) {
+
   .bar {
     display: flex;
     justify-content: space-between;
@@ -372,28 +374,36 @@ shadow:var(--sh);
 
   .burger {
     display: grid;
+    flex-shrink: 0;
   }
 
-  .tog {
+  #themeBtn {
     margin-left: auto;
   }
 
   #menu {
     position: absolute;
+    top: 68px;
     left: 0;
     right: 0;
-    top: 68px;
+
+    transform: none;
+    width: 100%;
 
     display: none;
     flex-direction: column;
     align-items: stretch;
-    gap: 0;
+    justify-content: flex-start;
 
+    gap: 4px;
     margin: 0;
-    padding: .5rem 1.25rem 1rem;
+    padding: 12px 20px 18px;
 
     background: var(--bg);
     border-bottom: 1px solid var(--line);
+    box-shadow: var(--sh);
+
+    z-index: 100;
   }
 
   #menu.open {
@@ -401,12 +411,42 @@ shadow:var(--sh);
   }
 
   #menu a {
+    display: flex;
     flex-direction: row;
+    align-items: center;
     justify-content: flex-start;
-    gap: 12px;
-    padding: .85rem .5rem;
+
+    gap: 14px;
+    width: 100%;
+    padding: 12px 14px;
+
+    color: var(--ink);
+    font-size: 14px;
+    border: none;
+    border-radius: 12px;
+  }
+
+  #menu a svg {
+    display: block;
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+    stroke: currentColor;
+    fill: none;
+  }
+
+  #menu a span {
+    display: inline-block;
+  }
+
+  #menu a:hover,
+  #menu a.on {
+    color: var(--acc);
+    background: var(--card2);
+    border: none;
   }
 }
+
 
 @media(max-width:860px){
   .hero{
@@ -839,3 +879,5 @@ html[data-theme="dark"] #clubs .club {
         font-size: 1.6rem;
     }
 }
+
+
